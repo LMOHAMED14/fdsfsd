@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+}
+.her{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    align-items: center;
+
+}
+.btn{
+    color: aliceblue;
+    background-color: #ff5e7a;
+    border: none;
+    border-radius:  10px;
+    padding: 7px 15px;
+}
+.btn:hover{
+    background-color: pink;
+}
+.her a {
+    color: beige;
+    padding: 0 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.her a:hover{
+    background-color: aqua;
+}
